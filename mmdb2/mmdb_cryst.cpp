@@ -257,6 +257,8 @@ namespace mmdb  {
       n = -1;  // signal to finish processing of this structure
       return Error_EmptyCIF;
     }
+    if (n == -1)
+      n = 0;
 
     if (n>=Loop->GetLoopLength())  {
       n = -1;
